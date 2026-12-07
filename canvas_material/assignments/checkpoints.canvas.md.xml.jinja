@@ -41,7 +41,7 @@
         <tr><td><strong>Weight</strong></td><td>{{ cp['Weight'] }} of the course grade, scored on a 100-point analytic rubric</td></tr>
         <tr><td><strong>Submit</strong></td><td>{{ cp['Submit_Note'] }}</td></tr>
         <tr><td><strong>Revision</strong></td>
-            <td>{% if cp['Revisable'] == 'yes' %}Eligible for revision — submit within one week of receiving graded feedback; the revised score replaces the original on the criteria you improved.{% else %}Single submission.{% endif %}</td></tr>
+            <td>{% if cp['Revisable'] == 'yes' and cp['Id'] == 'cp11' %}Eligible for revision until {{ CP12_TAG_DUE_DAY }}, {{ CP12_TAG_DUE }}, 11:59 pm (the last day of classes): fix the package on <code>main</code>, push your <code>cp12-demo</code> tag, and resubmit here with its URL and a line on what you fixed. The revised score replaces the original on the criteria you improved.{% elif cp['Revisable'] == 'yes' %}Eligible for revision — submit within one week of receiving graded feedback; the revised score replaces the original on the criteria you improved.{% else %}Single submission.{% endif %}</td></tr>
         </tbody>
     </table>
     {% endcall %}
