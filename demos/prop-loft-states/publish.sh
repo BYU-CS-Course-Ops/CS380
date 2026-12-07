@@ -39,13 +39,15 @@ STACK=(
   "docs/roadmap|session-17"
   "docs/design-plain-forms|session-18"
   "docs/setup-guide|session-20"
+  "docs/known-issues|session-23"
 )
 declare -A TAG_MSG=(
   [session-14]="CS 301R Sessions 14-15: git standards (docs/git-standards.md)"
   [session-16]="CS 301R Session 16: the front door (CONTRIBUTING, code of conduct, templates, communication norms)"
   [session-17]="CS 301R Sessions 17-19: the plan (task form, docs/roadmap.md; on GitHub: epics, milestones, project board)"
   [session-18]="CS 301R Sessions 18-19: the plan, cut to fit (design §6: plain forms for the MVP; on GitHub: sizes, the slice label, the slice statement)"
-  [session-20]="CS 301R Session 20 on: the setup guide (docs/setup.md)"
+  [session-20]="CS 301R Sessions 20-22: the setup guide (docs/setup.md)"
+  [session-23]="CS 301R Session 23 on: what's known to be broken (docs/known-issues.md)"
 )
 
 THROUGH="${1:-}"

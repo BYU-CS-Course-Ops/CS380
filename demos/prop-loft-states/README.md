@@ -10,7 +10,8 @@
 | `session-16` | 16 | The front door: `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, issue forms + PR template, `docs/communication-norms.md`; labels + 3 seed issues | CP7 model, front-door examples (Session 16) |
 | `session-17` | 17 | The plan: `.github/ISSUE_TEMPLATE/task.yml`, `docs/roadmap.md`; on GitHub, the `epic` label, milestones M1/M2, five epics with tasks as sub-issues, the seeds triaged into tasks, a public project board | CP8 model; the worked decomposition (Session 17 §2–4); the Setting Up Your Board page |
 | `session-18` | 18–19 | The plan, cut to fit: design §6 *Decision: plain forms for the MVP, HTMX later* (§4 and §7 to match); on GitHub, a *Size* field with every M1/M2 card sized, a `slice` label on the five slice issues, the slice statement as M1's description, the Ready column in sequence | The live PR and board steps in Session 18 (§3, §5); CP8's after-state |
-| `session-20` | 20 on | `docs/setup.md`, README quickstart → guide | Setup-guide model (Session 20 §4) |
+| `session-20` | 20–22 | `docs/setup.md`, README quickstart → guide | Setup-guide model (Session 20 §4) |
+| `session-23` | 23 on | `docs/known-issues.md` (open bugs, temporary shortcuts, deliberate cuts, not yet checked), linked from the README; on GitHub, #31 (viewport bug, `good first issue`, M2, XS) and #32 (CI, `help wanted`, S) | Known-issues model (Session 23 §3; CP11's log) |
 
 **Adding a state:** build it on a branch through a PR (the project follows its own git standards: squash merge, written self-review), tag the merge commit `session-NN` with an annotated message, push the tag, and add a row both here and in Prop Loft's README table. Link files in the README table through the tag (`.../blob/session-NN/path`), so the links work from every tag.
 

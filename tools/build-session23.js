@@ -115,8 +115,8 @@ async function build() {
     [FA.FaDoorOpen, "Joined, not just used", "6 min"],
     [FA.FaQuestionCircle, "The five questions every newcomer asks", "15 min"],
     [FA.FaBalanceScale, "What any codebase owes the next person", "12 min"],
-    [FA.FaBoxOpen, "The launch package, laid out", "12 min"],
-    [FA.FaTools, "Workshop: your launch punch list", "25 min"],
+    [FA.FaBoxOpen, "The launch package, and if a team picks it up", "15 min"],
+    [FA.FaTools, "Workshop: your launch punch list", "22 min"],
     [FA.FaRoute, "Thanksgiving, then the last stretch", "5 min"]
   ];
   for (let i = 0; i < plan.length; i++) {
@@ -311,6 +311,26 @@ async function build() {
   footer(s);
   s.addNotes("Four minutes. Walk the six pieces and, for each, ask where its draft already lives: the design doc, the setup guide, the roadmap from CP8, the known-issues file from CP10, CONTRIBUTING and the norms, the test command. The point to land is that the package is mostly refresh and verify. Students mark each one exists, needs refresh, or needs writing during the workshop.");
 
+  // 12 If a team picks it up (optional addendum)
+  s = mk(); s.background = { color: C.white };
+  header(s, "Optional · ungraded", "If a team picks it up");
+  s.addText("A successor team at work, a capstone team, a group of contributors: a team that starts all at once needs more than one newcomer does. Three things only the founder can write:", { x: 0.6, y: 1.85, w: 12.1, h: 0.8, color: C.slate, fontFace: F.body, fontSize: 17, valign: "top", margin: 0 });
+  const tp = [
+    [FA.FaFileAlt, "A next-phase brief", "One page: the user, the evidence so far, and what success looks like for the next version"],
+    [FA.FaClipboardCheck, "Decision records", "Why this stack and this architecture, short, so a new team doesn't reargue them in week one"],
+    [FA.FaKey, "Ownership and access", "Who owns the organization and any accounts, where secrets live (never the secrets), and a real user the team can talk to"]
+  ];
+  for (let i = 0; i < tp.length; i++) {
+    const x = 0.6 + i * 4.1;
+    card(s, x, 2.85, 3.9, 3.05, C.cardBg, REVEAL(i + 1));
+    await iconCircle(s, tp[i][0], x + 0.3, 3.1, 0.62, C.teal, "FFFFFF", REVEAL(i + 1));
+    s.addText(tp[i][1], { x: x + 0.3, y: 3.85, w: 3.35, h: 0.5, color: C.ink, fontFace: F.head, fontSize: 19, bold: true, valign: "middle", margin: 0, ...REVEAL(i + 1) });
+    s.addText(tp[i][2], { x: x + 0.3, y: 4.4, w: 3.35, h: 1.4, color: C.ink, fontFace: F.body, fontSize: 16, valign: "top", margin: 0, ...REVEAL(i + 1) });
+  }
+  s.addText("Do it in Week 14's polish time, after CP11. Capstone faculty see it at Demo Day. No project is promised a team.", { x: 0.6, y: 6.1, w: 12.1, h: 0.7, color: C.tealDk, fontFace: F.body, fontSize: 17, bold: true, italic: true, valign: "middle", margin: 0 });
+  footer(s);
+  s.addNotes("Three minutes, taken from the workshop. Lead with the general case: any project a team takes over needs these, at work or in open source. Then the course's: the capstone instructors say every project here is a possible capstone seed, and none has been chosen. One click per card. Stress optional and ungraded, after CP11. A capstone team sizes its own backlog and sets up CI in its first weeks, so founders don't do those.");
+
   // 12 The checklist
   s = mk(); s.background = { color: C.white };
   header(s, "Contributor-Readiness Checklist", "One page, two uses");
@@ -332,7 +352,7 @@ async function build() {
 
   // 13 Workshop
   s = mk(); s.background = { color: C.navy };
-  darkHeader(s, "Workshop · 25 min", "One launch punch list, in your tracker");
+  darkHeader(s, "Workshop · 22 min", "One launch punch list, in your tracker");
   const wk = [
     ["Three inputs", "Your top-five fix list · today's self-check (every stall or fail) · the package map (what needs writing)"],
     ["Merge and rank", "By joinability: what would stop a newcomer first goes first"],
@@ -352,7 +372,7 @@ async function build() {
     { text: "If someone forked this in January, with no one to ask, what would stop them first? That item goes to the top." }
   ], { x: 0.95, y: 5.75, w: 11.4, h: 1.0, color: C.navy, fontFace: F.body, fontSize: 17, valign: "middle", margin: 0, lineSpacingMultiple: 1.04 });
   footer(s, "7E92A8");
-  s.addNotes("Twenty-five minutes; leave this up. Circulate to every project at least twice with the January question. Most punch lists come out top-heavy with features; push joinability items up. Each item becomes an issue so the tracker stays the source of truth to the end. Make sure every student has filled in Since the audit before they leave; the Dec 2 tester needs it.");
+  s.addNotes("Twenty-two minutes; leave this up. Circulate to every project at least twice with the January question. Most punch lists come out top-heavy with features; push joinability items up. Each item becomes an issue so the tracker stays the source of truth to the end. Make sure every student has filled in Since the audit before they leave; the Dec 2 tester needs it.");
 
   // 14 Wrap
   s = mk(); s.background = { color: C.navy };

@@ -7,7 +7,7 @@
 - **Bring:** your **audit sheet + top-five fix list** from last Wednesday — today turns them into the contributor-readiness plan.
 **Maps to:** Design Week 12, Session A — *contributor-readiness checklist; new-contributor needs.* *(Week 12's Session B is lost to Thanksgiving — its peer-onboarding round 2 folds into the Dec 2 studio.)*
 
-> **Status: OUTLINE (v2) · deck built** (`canvas_material/lectures/powerpoint/Session23-BuiltToBeJoined.pptx`, 14 slides, `tools/build-session23.js`; general-first throughout: slide 3 asks when they were last new to a codebase, slide 5 sets each need's open-source artifact beside its team-at-work equivalent, slide 8 states what any codebase owes the next person before the course's version). *v2 (Tom's notes, Oct 30): **recalibrate to the general principle.** Weeks 9–11 were heavily about getting each repo ready; today steps back out — the five newcomer needs are what any newcomer to any project asks (a new hire on a team, a contributor to an open-source project, someone inheriting an internal tool, you in eight months), and each student's project is the lived example. Every block below leads with the general case. Also: the testing floor is set (§3), Thanksgiving week carries no expectation (§6), and the contributor-readiness checklist is built.* The only session this week (Wed Nov 25 = no classes). The last *teaching* session of the course — everything after is studio, rehearsal, and the demo. Deliverable horizon: **Launch & Onboarding Package draft** takes shape this week; **CP11 (Launch Package + Retrospective) due Wed, Dec 2.**
+> **Status: OUTLINE (v2) · deck built** (`canvas_material/lectures/powerpoint/Session23-BuiltToBeJoined.pptx`, 15 slides, `tools/build-session23.js`; general-first throughout: slide 3 asks when they were last new to a codebase, slide 5 sets each need's open-source artifact beside its team-at-work equivalent, slide 8 states what any codebase owes the next person before the course's version). *v2 (Tom's notes, Oct 30): **recalibrate to the general principle.** Weeks 9–11 were heavily about getting each repo ready; today steps back out — the five newcomer needs are what any newcomer to any project asks (a new hire on a team, a contributor to an open-source project, someone inheriting an internal tool, you in eight months), and each student's project is the lived example. Every block below leads with the general case. Also: the testing floor is set (§3), Thanksgiving week carries no expectation (§6), and the contributor-readiness checklist is built.* The only session this week (Wed Nov 25 = no classes). The last *teaching* session of the course — everything after is studio, rehearsal, and the demo. Deliverable horizon: **Launch & Onboarding Package draft** takes shape this week; **CP11 (Launch Package + Retrospective) due Wed, Dec 2.**
 
 ---
 
@@ -60,7 +60,7 @@ By the end of this session, a student can:
   - **The known-issues / tech-debt log** (`docs/known-issues.md`): every labeled throwaway corner (Wk 19), every deliberate cut (Wk 21), every unfixed audit finding — *written down.* An honest log is a joinability feature: it tells a newcomer what's real.
 - The founder's framing: technical debt isn't shameful; **undocumented** technical debt is.
 
-### 4. The Launch & Onboarding Package — laid out — 12 min
+### 4. The Launch & Onboarding Package — laid out, plus the capstone-seed addendum — 15 min
 - The CP11 skeleton (draft due as it takes shape this week; assembled Dec 2):
   - **Architecture overview** (refresh the design-doc diagrams to as-built)
   - **Setup verification** (onboarding guide + evidence it works cold)
@@ -69,8 +69,9 @@ By the end of this session, a student can:
   - **Onboarding guide for new contributors** (the five needs, answered)
   - **A test a newcomer can run** (the testing floor, §3)
 - Each item traces to something that already exists in draft — the package is assembly + honesty, not new invention. Each project maps: exists / needs refresh / needs writing, with names.
+- **If a team picks it up — optional, ungraded (3 min; deck slide 12).** General case first: a team taking over at once (a successor team at work, contributors, a capstone team) needs more than one newcomer does. Three founder-only items: a **next-phase brief**, short **decision records**, an **ownership and access plan**. Every project here is a possible capstone seed (capstone instructors, Nov 2026); none chosen — don't promise carry-forward. Done after CP11 in Week 14's polish time; faculty see it at Demo Day. Sized backlog and CI are the capstone team's first-weeks work.
 
-### 5. Project working block — readiness plan — 25 min
+### 5. Project working block — readiness plan — 22 min
 - Each project merges three inputs into one **launch punch list**: the top-five fix list (audit), the five-needs gaps (today), and the package to-do map (§4).
 - Rank by joinability impact; assign owners; put the items in the tracker (they're issues like everything else — eat the dog food to the end).
 - Instructor circulates with the newcomer's question: *"if I forked this in January with no one to ask — what kills me first?"* That item goes to the top.
@@ -93,15 +94,9 @@ By the end of this session, a student can:
 
 ## Open questions / decisions before we flesh this out
 
-- **Capstone-seed track — decided in principle (Tom, Oct 30): an optional, ungraded addendum**, introduced today, done in Week 14's polish time, shown to faculty at Demo Day. **Outline-only for now:** Tom is checking with the capstone instructors before any of it goes on a slide, the student page, or the checklist. A capstone project differs from CP11's case: not one stranger on a starter issue, but a 4–5 person team, with the founder as product owner, starting a semester at once. The polish is what lets that team start without relitigating what's already decided.
-  - **Belongs with the founder this semester:**
-    1. **A one-page next-phase brief:** the user, the evidence, and success criteria for the next version; maps onto the capstone's PRD (what CP2 was built to feed).
-    2. **Short decision records:** why this stack and architecture, so a new team doesn't reargue them in week one.
-    3. **An ownership and access plan:** who owns the GitHub organization, any hosting or service accounts, and where secrets live; plus a real user or partner the team can talk to.
-  - **Possibly the capstone team's work — pending the capstone instructors:**
-    4. **A backlog sized for a team semester** (the next two or three epics split into parallel issues).
-    5. **Automated checks (CI) on every pull request.**
-  - Revisit after the conversation; until then, nothing student-facing mentions it.
+- ~~**Capstone-seed track**~~ **resolved (Tom, Nov 23): an optional, ungraded addendum, now on slide 12 and the student page.** The capstone instructors consider every project a possible capstone seed; none is chosen, so nothing student-facing promises carry-forward. A capstone project differs from CP11's case: not one stranger on a starter issue, but a 4–5 person team, with the founder as product owner, starting a semester at once. Done in Week 14's polish time, after CP11; shown to faculty at Demo Day.
+  - **The founder's, this semester:** (1) a one-page next-phase brief (the user, the evidence, success criteria for the next version; maps onto the capstone's PRD, which CP2 was built to feed); (2) short decision records on the stack and architecture; (3) an ownership and access plan (who owns the organization, hosting and service accounts, where secrets live; a real user or partner the team can talk to).
+  - **The capstone team's, in its first weeks:** a backlog sized for a team semester, and CI on every pull request. Not raised with the capstone instructors; assumed (Tom, Nov 23).
 - ~~**Testing floor**~~ **resolved (Tom, Oct 30): formalized.** At least one automated test on the slice's core logic, run by the setup guide's command, passing on the launch tag. Stated today (§3); carried by CP11 (*Contributor-readiness*, and a CP11 requirement) and the checklist. CP10's Exemplary-only rule stands for CP10.
 - ~~**Thanksgiving-week expectations**~~ **resolved (Tom, Oct 30): none.** Optional work on open issues or the MVP is up to each student (§6).
 
@@ -122,4 +117,4 @@ By the end of this session, a student can:
 
 ---
 
-*Next step: Tom confirms the capstone-seed addendum with the capstone instructors (outline-only until then). Student page written (`canvas_material/lectures/session-pages/Session23-StudentPage.md.jinja`, marked to publish; general-first; no capstone addendum). Deck built (14 slides: title · today · the last time you were new · joined vs. used · the five needs · the bars · your audit by need · what any codebase owes · the testing floor · technical debt · the launch package · the checklist · workshop · wrap). Before class: write 3–4 anonymized audit findings on the board for slide 7. Checklist built; CP11 handout and rubric reviewed. Related: `Session22-Nov18-Outline.md`, `Session24-Nov30-Outline.md`, `rubrics.md` (CP11).*
+*Capstone-seed addendum resolved Nov 23 (slide 12, the student page). Student page written (`canvas_material/lectures/session-pages/Session23-StudentPage.md.jinja`, marked to publish; general-first; includes the optional capstone-seed addendum). Deck built (15 slides: title · today · the last time you were new · joined vs. used · the five needs · the bars · your audit by need · what any codebase owes · the testing floor · technical debt · the launch package · if a team picks it up · the checklist · workshop · wrap). Before class: write 3–4 anonymized audit findings on the board for slide 7. Checklist built; CP11 handout and rubric reviewed. Related: `Session22-Nov18-Outline.md`, `Session24-Nov30-Outline.md`, `rubrics.md` (CP11).*

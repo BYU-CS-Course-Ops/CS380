@@ -107,6 +107,8 @@ The Size field, sizes, `slice` label, and slice statement are made **live in cla
 
 - [ ] **Print** the Contributor-Readiness Checklist (`canvas_material/resources/Contributor-Readiness-Checklist.pdf`), one per student.
 - [ ] **Pick 3–4 anonymized findings** from the Session 22 audit sheets for slide 7.
+- [x] **Publish Prop Loft `session-23`** (done Nov 23: PR #33, merged as `e9e98f6`, tagged): `docs/known-issues.md`, linked from the README status line, plus the README's `session-23` row. Two new issues back entries that had none: #31 (viewport bug; `good first issue`, M2, XS) and #32 (CI; `help wanted`, S, no milestone), both in Backlog. `publish.sh` carries the stage as `docs/known-issues|session-23`.
+- [x] **Capstone-seed addendum on slide 12 and the Session 23 page** (done Nov 23: deck rebuilt to 15 slides, linted, rendered; validator clean; deployed sandbox, then `fall26`: the deck file and page `s23` only).
 
 ## Before Session 24 — by Fri, Nov 27
 
