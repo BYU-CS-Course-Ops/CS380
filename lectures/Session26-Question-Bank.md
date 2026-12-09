@@ -2,7 +2,7 @@
 
 **CS 301R · Session 26 (Mon, Dec 7, 2026) · reusable on Demo Day (Mon, Dec 14)**
 
-> **Instructor-only.** Use it when the room's questions go soft. Ask **one per project** after the peers have asked theirs, picked to fit what the pitch left open. The aim is to rehearse the questions faculty will ask on Demo Day, not to catch anyone out. Students know the *kinds* of question to expect: the Session 25 wrap and the Session 26 student page say Q&A tests whether the demo, the retrospective, and the repository agree. They don't see this list. On Demo Day, offer a copy to visiting faculty who ask what to probe.
+> **Instructor-only.** Use it when the room's questions go soft. Ask **one per project** after the peers have asked theirs, picked to fit what the pitch left open. The aim is to rehearse the questions faculty will ask on Demo Day, not to catch anyone out. Students know the *kinds* of question to expect: the Session 25 wrap and the Session 26 student page say Q&A tests whether the demo, the retrospective, and the repository agree. They didn't see this list before the dry run; since Dec 9 a student version (same questions, the "strong" notes reworded as advice, #12 and #22 recast so students can ask them of themselves) is the Canvas page `pg-demo-day-questions` (`canvas_material/pages/Demo-Day-Questions.md.jinja`) in the Demo Day module. Keep the two in sync. On Demo Day, offer a copy to visiting faculty who ask what to probe.
 
 Every question here has a strong answer that's honest in either direction. "It held, and here's how we know" and "v1 didn't prove that; here's how we'd find out" score the same on CP12's *Q&A handling*. What scores low is deflection, or an answer the retrospective or the repository contradicts.
 

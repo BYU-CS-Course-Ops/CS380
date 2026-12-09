@@ -1,0 +1,74 @@
+Whenever you present work to people deciding whether to back it (a review board, an engineering lead, an investor, a prospective contributor), the presentation is only half of it. The other half is the questions, and those are mostly predictable. They probe the gap between what you said and what you can show. You can't script the answers, but you can make sure none of the questions catches you cold. *(In this course, that's the five minutes of Q&A after your pitch and demo at Demo Day, {{ DEMO_DAY_DAY }}, {{ DEMO_DAY_DATE }}, scored as* Q&A handling *on <course-link type="assignment" id="cp12">CP12</course-link>. Some of these were asked at the dry run. Expect them, or ones like them, from faculty.)*
+
+**Every question here has a strong answer that's honest in either direction.** "It held, and here's how we know" and "the first version didn't prove that; here's how we'd find out" are equally good answers. What goes badly is deflection, or an answer your own documents contradict. Anyone who has read your retrospective or opened your repository will notice.
+
+## How to use this list
+
+1. **Read it against your own documents, not in your head.** For each question, find the line in your retrospective, README, roadmap, or known-issues log that answers it. If there's no such line, you've found either a gap to fix before your tag or a question to practice answering.
+2. **Pick the three you'd least like to be asked.** Say your answers out loud to a teammate, a roommate, or your phone's voice recorder. An answer that's clear in your head often isn't when you say it.
+3. **Keep answers short.** Thirty seconds, a fact, and where it's written down. If they want more, they'll ask.
+4. **Don't memorize scripts.** The real question will be worded differently. Know your evidence, and the wording takes care of itself.
+
+---
+
+## 1. What need does this serve?
+
+1. **Who, specifically, is the user?** Name one real person or role, not a demographic.
+   *A strong answer:* names someone you talked to, and what that person does today without your project.
+2. **What evidence says the need is real, beyond your own experience?**
+   *A strong answer:* cites discovery conversations, a user who tried the slice, or a persona honestly tagged `[E]`/`[A]`. "Everyone has this problem" is weak.
+3. **What do people use today instead, and why isn't it good enough?**
+   *A strong answer:* names the workaround and what it costs them. "Nothing exists" is usually wrong, and your audience will know it.
+4. **Did anything in discovery change your mind about the need?**
+   *A strong answer:* a concrete change, or "no, and here's what could have changed it."
+5. **If you put this in front of your user tomorrow, what would they say first?**
+
+## 2. What has been built?
+
+6. **What exactly did that demo prove, and what did it only show?**
+   *A strong answer:* separates the two without being asked twice.
+7. **What doesn't the slice do yet that a user would expect?**
+   *A strong answer:* names it plainly and points at where it's logged.
+8. **Which of your first-version claims held, and how do you know?**
+   *A strong answer:* cites the falsifier, the thing that could have shown the claim wrong and didn't.
+9. **What was the hardest bug, and what did it teach you?**
+   *A strong answer:* traces the bug to a wrong assumption or a part of the system, the way a good debug log does.
+10. **What breaks first at ten times the users, or the data?**
+    *A strong answer:* a specific bottleneck, and whether it matters yet. "Nothing" is a red flag.
+11. **What did you cut, and was it the right call?**
+    *A strong answer:* the cut, why you made it, and the evidence for or against it since.
+12. **If the live demo fails, what will you do?**
+    *A strong answer:* a fallback that already exists and that you've tried, not one you'd improvise.
+
+## 3. Where does it go next, and how can others join?
+
+13. **What's the first thing a new contributor would do in their first hour?**
+    *A strong answer:* points at a real `good first issue` and your onboarding guide, not a promise.
+14. **What did your onboarding tester trip on, and what did you do about it?**
+    *A strong answer:* the specific stall, and that it's fixed or logged. Make sure your retrospective and the signed checklist tell the same story.
+15. **Why would someone choose to work on this rather than something else?**
+16. **What's on your roadmap that you'd cut first if time got short?**
+    *A strong answer:* has a ranking. "It's all important" is weak.
+17. **Who responds to a pull request two months from now, and how fast?**
+    *A strong answer:* a commitment in your communication norms that you'll actually keep after the semester ends.
+18. **What does the next version need to prove that this one didn't?**
+    *A strong answer:* matches what your retrospective says the first version didn't prove.
+
+## 4. Does your story hold together?
+
+19. **What did discovery find that visibly shaped what you built?**
+    *A strong answer:* a direct line from one finding to one design decision.
+20. **If you started this project over tomorrow, what would you do differently?**
+    *A strong answer:* one process change and one product change, each specific enough to act on. Answers that only blame time are weak.
+21. **Which of your original claims was the biggest surprise, either way?**
+22. **Your retrospective says X. How does that square with what the demo showed?**
+    This is the question faculty most often ask. To prepare, reread your retrospective right after a run-through of your demo. Find any sentence the demo doesn't back up, then either fix the demo or be ready to explain the gap.
+
+## 5. The open-ended ones
+
+23. **What are you proudest of, and what are you least sure of?**
+24. **What would you tell someone starting on this project from your repository next month?**
+
+---
+
+*These questions follow the three questions your presentation answers: what need does this serve, what has been built, and where does it go next and how can others join you in building it. The rubric for* Q&A handling *is on the <course-link type="page" id="pg-rubrics">Assignment Rubrics</course-link> page.*
